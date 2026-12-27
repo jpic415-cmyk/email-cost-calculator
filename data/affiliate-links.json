@@ -1,10 +1,10 @@
 {
   "_readme": "All outbound vendor links on the site come from this file. Each url is a PLACEHOLDER until Jason joins the affiliate program and pastes his real tracking link. After editing, run: node scripts/build.mjs (this regenerates assets/data.js). Until a link is swapped, the site sends visitors to the vendor's official pricing page instead, so no placeholder URL is ever exposed.",
-  "status": "PLACEHOLDER_SWAP_AFTER_APPROVAL",
+  "status": "PARTIAL_SYSTEME_LIVE",
   "links": {
     "systeme": {
       "name": "systeme.io",
-      "url": "https://PLACEHOLDER_SWAP_AFTER_APPROVAL.example/systeme-io",
+      "url": "https://systeme.io/?sa=sa028966308429d55ba024e3bb52b62a60d08b1d92",
       "fallback": "https://systeme.io/pricing",
       "program": "https://systeme.io/affiliate-program"
     },
