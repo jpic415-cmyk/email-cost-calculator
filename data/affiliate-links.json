@@ -1,0 +1,36 @@
+{
+  "_readme": "All outbound vendor links on the site come from this file. Each url is a PLACEHOLDER until Jason joins the affiliate program and pastes his real tracking link. After editing, run: node scripts/build.mjs (this regenerates assets/data.js). Until a link is swapped, the site sends visitors to the vendor's official pricing page instead, so no placeholder URL is ever exposed.",
+  "status": "PLACEHOLDER_SWAP_AFTER_APPROVAL",
+  "links": {
+    "systeme": {
+      "name": "systeme.io",
+      "url": "https://PLACEHOLDER_SWAP_AFTER_APPROVAL.example/systeme-io",
+      "fallback": "https://systeme.io/pricing",
+      "program": "https://systeme.io/affiliate-program"
+    },
+    "mailerlite": {
+      "name": "MailerLite",
+      "url": "https://PLACEHOLDER_SWAP_AFTER_APPROVAL.example/mailerlite",
+      "fallback": "https://www.mailerlite.com/pricing",
+      "program": "https://www.mailerlite.com/affiliate"
+    },
+    "kit": {
+      "name": "Kit",
+      "url": "https://PLACEHOLDER_SWAP_AFTER_APPROVAL.example/kit",
+      "fallback": "https://kit.com/pricing",
+      "program": "https://kit.com/affiliate"
+    },
+    "beehiiv": {
+      "name": "beehiiv",
+      "url": "https://PLACEHOLDER_SWAP_AFTER_APPROVAL.example/beehiiv",
+      "fallback": "https://www.beehiiv.com/pricing",
+      "program": "https://www.beehiiv.com/partners"
+    },
+    "getresponse": {
+      "name": "GetResponse",
+      "url": "https://PLACEHOLDER_SWAP_AFTER_APPROVAL.example/getresponse",
+      "fallback": "https://www.getresponse.com/pricing",
+      "program": "https://www.getresponse.com/affiliate-program"
+    }
+  }
+}
